@@ -14,6 +14,7 @@ from sklearn.ensemble import RandomForestRegressor
 
 DATA = Path("data/processed/events_processed.csv")
 MODEL_DIR = Path("data/models")
+MODEL_DIR.mkdir(parents=True, exist_ok=True)
 
 df = pd.read_csv(DATA)
 
@@ -125,5 +126,7 @@ joblib.dump(
     best_pipeline,
     MODEL_DIR / "best_model.pkl",
 )
+
+print(f"Best model saved to: {MODEL_DIR / 'best_model.pkl'}")
 
 print("\nBest Model:", best_name)
