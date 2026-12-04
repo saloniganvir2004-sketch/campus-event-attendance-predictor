@@ -145,12 +145,26 @@ The Streamlit dashboard provides:
 - Venue occupancy estimation
 - Capacity and turnout recommendations
 
+## Dashboard Screenshots
+
+### Dashboard Overview
+
+![Campus Event Attendance Predictor dashboard overview](docs/screenshots/dashboard-overview.png)
+
+### Attendance Analytics Summary
+
+![Attendance analytics summary](docs/screenshots/dashboard-summary.png)
+
+### Attendance Prediction
+
+![Campus event attendance prediction interface](docs/screenshots/attendance-prediction.png)
+
 ## Run the Project Locally
 
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/saloniganvir2004-sketch/campus-event-attendance-predictor.git
 cd campus-event-attendance-predictor
 ```
 
